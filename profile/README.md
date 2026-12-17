@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/LauguiSolutions/.github/main/banner_github_laugui.jpg" alt="Laugui" width="100%" />
+  <img src="https://raw.githubusercontent.com/LauguiGroup/.github/main/banner_github_laugui.jpg" alt="Laugui" width="100%" />
 </p>
 
 <h1 align="center">Laugui</h1>
